@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 07
 
-- **Tên nhóm**
+- **Tên nhóm:** Titanic
 - **Lớp**
 - **Nhóm đọc chéo datasheet của chúng tôi**
 
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | nguyenhung1901 | | | Vòng đời AI, nguồn dữ liệu, datasheet, số liệu |
+| 2 | mynameduyjob | | | Sự cố, thuộc tính, risk register, ghi chép Lab 7 |
+| 3 | ninhtrinhdev | | | Yêu cầu kiểm được, khảo sát AI, danh mục AI, Charter |
 
 ## Vai trong ba chu trình và Lab 7
 
