@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 07
 
 - **Tên nhóm:** Titanic
-- **Lớp**
+- **Lớp** L3 - Track 5
 - **Nhóm đọc chéo datasheet của chúng tôi**
 
 ## Thành viên
@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | nguyenhung1901 | | | Vòng đời AI, nguồn dữ liệu, datasheet, số liệu |
-| 2 | mynameduyjob | | | Sự cố, thuộc tính, risk register, ghi chép Lab 7 |
-| 3 | ninhtrinhdev | | | Yêu cầu kiểm được, khảo sát AI, danh mục AI, Charter |
+| 1 | nguyenhung1901 | Nguyễn Văn Hùng | 2A202603816 | Vòng đời AI, nguồn dữ liệu, datasheet, số liệu |
+| 2 | mynameduyjob | Phạm Duy Đức | 2A202603611 | Sự cố, thuộc tính, risk register, ghi chép Lab 7 |
+| 3 | ninhtrinhdev | Trịnh Ngọc Ninh | 2A202603996 | Yêu cầu kiểm được, khảo sát AI, danh mục AI, Charter |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -20,16 +20,16 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · vòng đời AI | | | |
-| Chu trình 2 · rủi ro AI | | | |
-| Chu trình 3 · yêu cầu kiểm được | | | |
-| Lab 7 | | | |
+| Chu trình 1 · vòng đời AI | nguyenhung1901 | mynameduyjob | ninhtrinhdev |
+| Chu trình 2 · rủi ro AI | mynameduyjob | ninhtrinhdev | nguyenhung1901 |
+| Chu trình 3 · yêu cầu kiểm được | ninhtrinhdev | nguyenhung1901 | mynameduyjob |
+| Lab 7 | nguyenhung1901 | mynameduyjob | ninhtrinhdev |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @nguyenhung1901
 
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm:** Phụ trách Chu trình 1 và phần nguồn dữ liệu, datasheet của Lab A. Hoàn thiện bảng vòng đời AI K1–K8 và M1–M2, quyết định sử dụng bốn nguồn dữ liệu, lọc 23 hồ sơ phản đối khỏi S1B_APP, đối chiếu số liệu trên 977 hồ sơ và viết đủ 7 mục datasheet. Đối chiếu thêm ma trận truy cập, lịch lưu giữ Ngày 5 và DPIA, quy trình quyền chủ thể Ngày 6 để ghi rõ các quyền và điều kiện còn phải được phê duyệt cho DriverFast.
+- **Điều học được:** Một nguồn dữ liệu được thu thập hợp lệ cho mục đích tuyển dụng không tự động được dùng để huấn luyện AI. Cần kiểm tra riêng mục đích, bằng chứng đồng ý, quyền phản đối và quyền truy cập. Bỏ thuộc tính nhạy cảm khỏi mô hình cũng chưa đủ để bảo đảm công bằng vì nhãn lịch sử, biến đại diện và dữ liệu thiếu không đồng đều vẫn có thể truyền thông tin về nhóm được bảo vệ.
