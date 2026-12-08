@@ -2,7 +2,7 @@
 
 - **Tên nhóm:** Titanic
 - **Lớp** L3 - Track 5
-- **Nhóm đọc chéo datasheet của chúng tôi**
+- **Nhóm đọc chéo datasheet của chúng tôi**: VNairline
 
 ## Thành viên
 
