@@ -38,3 +38,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Hoàn thiện Y1–Y6, phân loại 14 phản hồi khảo sát AI, lập danh mục 15 hệ thống (11 hệ thống AI, trong đó 4 shadow) và mục Quản trị AI của Charter.
 - Điều học được: Mức rủi ro theo luật và tác động nội bộ là hai việc khác nhau: DriverFast chỉ ở mức THAP theo luật vì không thuộc Danh mục QĐ 33/2026, nhưng tác động lên ứng viên vẫn CAO nên vẫn phải kiểm soát chặt.
+
+### @mynameduyjob
+
+- Việc đã làm: Phân tích và gắn nhãn rủi ro, giai đoạn phát sinh, nhóm NIST và mức Luật 134 cho 6 sự cố AI thực tế (`ngay-07/su-co.csv`); kiểm tra biến đại diện và phân loại đủ 15 thuộc tính của tập hồ sơ DriverFast (`ngay-07/quyet-dinh-thuoc-tinh.csv`); lập sổ rủi ro 10 mục có dẫn chứng số liệu và kiểm soát định lượng (`ngay-07/risk-register.csv`); tổng hợp câu trả lời có bằng chứng cho 4 câu hỏi thảo luận (`ngay-07/lab-7.md`).
+- Điều học được: Chỉ xóa các cột nhạy cảm như `gioi_tinh` hay `tuoi` không giúp mô hình hết thiên lệch vì thông tin vẫn rò rỉ mạnh qua các biến đại diện (`ten_dem` từ `ho_ten` có Cramér's V = 1,00; `thiet_bi` có V = 0,33; tình trạng bỏ trống `nam_kinh_nghiem` có V = 0,30 do Nữ trống 25% so với Nam 3%) và qua chính nhãn lịch sử của con người (tỷ số duyệt theo khu vực chỉ đạt 0,66). Do đó phải giữ riêng thuộc tính được bảo vệ ở phạm vi `KIEM_DINH` để đo công bằng, đồng thời phân biệt rõ mức rủi ro pháp lý theo Danh mục QĐ 33/2026 (`THAP`) với mức tác động nội bộ lên sinh kế (`CAO`) và rủi ro rò rỉ dữ liệu từ các công cụ Shadow AI chưa qua phê duyệt.
