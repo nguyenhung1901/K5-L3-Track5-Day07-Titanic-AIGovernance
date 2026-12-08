@@ -1,6 +1,6 @@
 # Lab 7: ghi chép của nhóm
 
-**Nhóm:** Titanic   **Thành viên có mặt:** 3 thành viên nhóm Titanic (`@nguyenhung1901`, `@mynameduyjob` và thành viên thứ 3 — danh sách đầy đủ tại TEAM.md)
+**Nhóm:** Titanic   **Thành viên có mặt:** 3 thành viên nhóm Titanic (`@nguyenhung1901`, `@mynameduyjob`, `@ninhtrinhdev` — danh sách đầy đủ tại TEAM.md)
 
 ## Ba câu hỏi
 1. Nguồn dữ liệu nào nhóm tranh luận lâu nhất trước khi quyết định? Điều gì làm nhóm chốt?
