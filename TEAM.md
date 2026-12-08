@@ -33,3 +33,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Việc đã làm:** Phụ trách Chu trình 1 và phần nguồn dữ liệu, datasheet của Lab A. Hoàn thiện bảng vòng đời AI K1–K8 và M1–M2, quyết định sử dụng bốn nguồn dữ liệu, lọc 23 hồ sơ phản đối khỏi S1B_APP, đối chiếu số liệu trên 977 hồ sơ và viết đủ 7 mục datasheet. Đối chiếu thêm ma trận truy cập, lịch lưu giữ Ngày 5 và DPIA, quy trình quyền chủ thể Ngày 6 để ghi rõ các quyền và điều kiện còn phải được phê duyệt cho DriverFast.
 - **Điều học được:** Một nguồn dữ liệu được thu thập hợp lệ cho mục đích tuyển dụng không tự động được dùng để huấn luyện AI. Cần kiểm tra riêng mục đích, bằng chứng đồng ý, quyền phản đối và quyền truy cập. Bỏ thuộc tính nhạy cảm khỏi mô hình cũng chưa đủ để bảo đảm công bằng vì nhãn lịch sử, biến đại diện và dữ liệu thiếu không đồng đều vẫn có thể truyền thông tin về nhóm được bảo vệ.
+
+### @ninhtrinhdev
+
+- Việc đã làm: Hoàn thiện Y1–Y6, phân loại 14 phản hồi khảo sát AI, lập danh mục 15 hệ thống (11 hệ thống AI, trong đó 4 shadow) và mục Quản trị AI của Charter.
+- Điều học được: Mức rủi ro theo luật và tác động nội bộ là hai việc khác nhau: DriverFast chỉ ở mức THAP theo luật vì không thuộc Danh mục QĐ 33/2026, nhưng tác động lên ứng viên vẫn CAO nên vẫn phải kiểm soát chặt.
