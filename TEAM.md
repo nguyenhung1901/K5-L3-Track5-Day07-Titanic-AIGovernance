@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 07
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm**: Titanic
+- **Lớp**: L3 - Track 5
 - **Nhóm đọc chéo datasheet của chúng tôi**
 
 ## Thành viên
