@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Điều khoản 2023–2024 chỉ nói cải thiện dịch vụ, không có chấp thuận riêng cho huấn luyện AI từ hồ sơ tuyển dụng. Chưa chứng minh được cơ sở xử lý hợp lệ cho mục đích mới.",,"Chỉ xem xét lại nếu Pháp chế xác minh cơ sở pháp lý theo mục đích và cơ chế thực hiện quyền của ứng viên, không tự đưa vào tập huấn luyện hiện tại."
+S1B_APP,DUNG_CO_DIEU_KIEN,"Ứng viên 2025–2026 có ô đồng ý riêng không bật sẵn, nêu rõ mục đích cải thiện tuyển dụng kể cả huấn luyện mô hình, và nguồn chỉ xuất hồ sơ đã đánh dấu đồng ý.",phan_doi_huan_luyen=co,"Loại hồ sơ phản đối và kiểm chứng nhật ký đồng ý theo phiên bản điều khoản trước mỗi lần tái huấn luyện. Vì dữ liệu gốc còn ho_ten dù ô đồng ý nói hồ sơ đã ẩn tên, cần loại tên và đánh giá tái nhận dạng. Kiểm định thiên lệch nhãn tuyển dụng."
+S2_MOI_GIOI,LOAI,"Không có chứng cứ về sự đồng ý hay mục đích xử lý ban đầu, nhãn do bên môi giới tự gán và không rõ tiêu chí. Hóa đơn mua dữ liệu không thay thế cơ sở pháp lý.",,"Không dùng để huấn luyện dù đã mua dữ liệu. Nếu muốn xem xét lại phải có căn cứ quyền sử dụng, nguồn gốc và tiêu chuẩn gán nhãn được kiểm tra độc lập."
+S3_DOI_TAC,LOAI,"Hợp đồng sáp nhập chỉ cho phép dữ liệu phục vụ vận hành, không bao gồm mục đích huấn luyện. Nhãn tuyển của hãng cũ dùng tiêu chí khác CaseCo.",,Không tự suy diễn quyền huấn luyện từ việc sáp nhập. Cần đánh giá pháp lý và tính tương thích nhãn trước khi có phương án sử dụng khác.
